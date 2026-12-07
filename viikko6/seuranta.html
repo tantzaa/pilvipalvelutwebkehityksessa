@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytiikka ja CORS</title>
+</head>
+<body>
+
+    <h1>Mihin seurantaa voidaan hyödyntää?</h1>
+
+    <p>
+        Seurantaa voidaan hyödyntää siten, että käytetään verkkoanalytiikkaa apuna seuraamiseen. 
+        Se auttaa seuraamaan miten käyttäjän käyttävät sovellusta ja mitkä ovat niitä toimintoja,
+        joita käyttäjät käyttävät eniten.
+        Cloudflare Web Analyticsin avulla kehittäjä pystyy näkemään esimerkiksi sivulatausten määrän,
+        mitkä ovat suosituimpia sivuja ja millä laitteilla on sivustoja käytetty.
+        Kun nämä tiedot saadaan, auttaa se parantamaan sovelluksen käytettävyyttä, tunnistamaan ongelmatilanteet
+        ja kehittämään käyttäjätarpeisiin perustuen uusia ominaisuuksia.
+        Suorituskyvynongelmien havaitseminen ja seuraaminen tapahtuu analytiikan avulla sujuvasti. Sen avulla voidaan 
+        myös huomata miten sovellus toimii eri laitteilla tai selaimilla.
+        Analytiikan keräämä dara korostuu etenkin silloin, kun sovelluksella on paljon käyttäjiä ja 
+        halutaan sovelluksesta käyttäjäystävällinen.
+        Analytiikassa ei yksittäistä käyttäjää tunnisteta vaan tieto kerätään palvelun teknistä kehittämistä
+        ja käytettävyyden arviointia varten.
+    </p>
+
+    <h2>CORS-ongelman välttäminen</h2>
+
+    <p>
+        CORS tarkoittaa selaimen tietoturvamekanismia, joka säätelee saako verkkosivu 
+        hakea resursseja/dataa toisesta alkuperästä.
+        Ilman tätä rajoitetta voisi verkkosivusto lukea käyttäjän selaintietoja tai jopa tehdä pyyntöjä 
+        käyttäjän puolesta.
+        Ongelmaa voidaan välttää käyttämällä palvelimen
+        määrittämiä Access-Control-Allow-Origin-otsakkeita tai toteuttamalla
+        rajapintakutsut oman palvelimen kautta. Tällöin selain kommunikoi
+        oman palvelimen kanssa, joka hakee tiedot ulkoisesta rajapinnasta.
+    </p>
+
+</body>
+</html>
